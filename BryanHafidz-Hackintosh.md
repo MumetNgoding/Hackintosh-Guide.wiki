@@ -150,9 +150,11 @@
 [Apple](https://www.apple.com) | [Clover](https://sourceforge.net/projects/cloverefiboot) | [Acidanthera](https://github.com/acidanthera) | [Rehabman](https://github.com/RehabMan/Laptop-DSDT-Patch) | [Mieze](https://github.com/Mieze/RTL8111_driver_for_OS_X) | [Mirone](https://github.com/Mirone/AppleHDAPatcher) | [EmlyDinesh](https://osxlatitude.com/forums/topic/1948-elan-focaltech-and-synaptics-smart-touchpad-driver-mac-os-x) | [AnV](https://github.com/andyvand/FixEDID_Devel) | [Piker R. Alpha](https://github.com/Piker-Alpha/ssdtPRGen.sh) | [InsanelyMac](https://www.insanelymac.com/forum) | [Olarila](http://olarila.com/forum) | [OSXLatitude - Forum](https://osxlatitude.com/forums) | [Forum Hackintosh Indonesia - Facebook](https://www.facebook.com/groups/259810757548439/) | [Olarila Hackintosh - Facebook](https://www.facebook.com/groups/olarila/) | <b>And Other Developers</b> who aren't mentioned.
 
 ### You can give me a cup of coffee :) : 
-- Bitcoin : 
-- Ethereum : 
-- Doge : 
+- Bitcoin : 3Hz6QVak8tYo7x84i8t3WA3BZoSmtv2Yzu
+- Ethereum or Erc20 Token : 0xaabeF4Fb5902950503c2d9a87396D7389DA734c5
+- Doge : DTk6Pyo1mLBxkhnhLAfNpyWsarV3EkwLco
+- Ovo By Message on Facebook
+- Dana By Message on Facebook
 
 ### You can Find me in Facebook : 
 - [Nugroho](www.facebook.com/pwnable)
