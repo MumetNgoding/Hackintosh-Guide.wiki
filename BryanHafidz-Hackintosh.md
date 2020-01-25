@@ -74,7 +74,6 @@
 - [x] USBInjectAll.kext
 - [x] Lilu.kext
 - [x] WhateverGreen.kext
-- [x] CPUFriendDataProvider.kext
 - [x] VoodooPS2Controller.kext
 
 ### KEXT/Other Add On List : 
