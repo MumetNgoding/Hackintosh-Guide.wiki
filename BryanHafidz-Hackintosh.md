@@ -22,7 +22,7 @@
 - [x] LAN Ethernet Realtek RTL81xE (RealtekRTL8111.kext)
 - [x] Battery Indicator (DSDT Patch for ASUS + ACPIBatteryManager.kext)
 - [x] WebCam for Facetime HD Camera Built-In
-- [x] USB3.0 Port Must be Rename XHCI to XHC in config.plist, USB2.0 Ports Rename EHC1/EHC2 to EH01/EH02 (DSDT Patch for USB Power + USBInjectAll.kext)
+- [x] USB3.0 Port Must be Rename XHCI to XHC in config.plist, USB2.0 Ports Rename EHC1/EHC2 to EH01/EH02 (DSDT Patch for USB Power)
 - [x] Sleep and Wake (DSDT Patch _PRW 0x0D USB3 (INSTANT WAKE) / FOR SLEEP)
 - [x] Power Management CPU (Generate with SSDT Generator) for sync to CPUFriend.kext and CPUFriendDataProvider.kext
 - [x] Dual Monitor (Use DVI to HDMI Converter)
@@ -53,10 +53,10 @@
 - [x] Add IMEI
 - [x] 7-series/8-series USB
 ### Add On DSDT Patch List : 
-- [x] APPLE Names.txt
-- [x] Rename GFX0 IGPU.txt
+- [x] APPLE Names
+- [x] Rename GFX0 IGPU
 - [x] _PRW 0x0D USB3 (INSTANT WAKE)
-- [x] graphics_Rename-B0D3.txt
+- [x] graphics_Rename-B0D3
 - [x] Fn Key F5 + F6 For Brightness
 ## References DSDT Patch : 
 [Tonymacx86 By Rehabman](https://www.tonymacx86.com/threads/guide-patching-laptop-dsdt-ssdts.152573/)  ||
@@ -71,7 +71,7 @@
 - [x] AppleAlc (Audio)
 - [x] ACPIBatteryManager (Battery Indicator)
 - [x] FakeSmc (With Plugins Sensors)
-- [x] USBInjectAll.kext
+- [x] USBInjectAll.kext (Removed at Changelog V.1.0)
 - [x] Lilu.kext
 - [x] WhateverGreen.kext
 - [x] VoodooPS2Controller.kext
@@ -114,13 +114,25 @@
 
 <img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/HackintoolUSB.png" alt="macOS Mojave" align="center">
 
+- [x] Changelog V.1.0 HackintoolUSB
+
+<img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/ChangelogHackintoolUSB.png" alt="macOS Mojave" align="center">
+
 - IntelSensor
 
 <img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/IntelSensor.png" alt="macOS Mojave" align="center">
 
+- [x] Changelog V.1.0 Intel-Sensor
+
+<img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/ChangelogIntelSensor.png" alt="macOS Mojave" align="center">
+
 - KextList
 
 <img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/KextList.png" alt="macOS Mojave" align="center">
+
+- [x] Changelog V.1.0 Kext-List
+
+<img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/ChangelogKextList.png" alt="macOS Mojave" align="center">
 
 - PCI-List
 
@@ -142,6 +154,23 @@
 
 <img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/USB-List.png" alt="macOS Mojave" align="center">
 
+- [x] Changelog V.1.0 USB-List
+
+<img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/ChangelogUSBList.png" alt="macOS Mojave" align="center">
+
+- IOReg-XCPM
+
+<img src="https://github.com/MumetNgoding/Hackintosh-Guide/blob/master/Screenshoot/XCPM.png" alt="macOS Mojave" align="center">
+
+## ChangeLog V.1.0 :
+
+- [x] Update Configuration Config.plist
+- [x] Update Configuration CPU PowerManagement
+- [x] Update Clover Version 5070
+- [x] Update Configuration DSDT for Native All USB Port
+- [x] Added Folder Inject CPU
+- [x] Added Boot Args (using -xcpm)
+- [x] Native All USB Port without Kext or Injector (Remove USBInjectAll.kext)
 
 
 ### Special Thanks and Credits to :
